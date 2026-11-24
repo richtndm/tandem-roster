@@ -1,306 +1,306 @@
 {
- "generated": "2026-11-20T11:12:41.643Z",
- "showsUpdated": "2026-11-17T14:14:13Z",
+ "generated": "2026-11-24T11:13:07.149Z",
+ "showsUpdated": "2026-11-23T15:12:20Z",
  "roster": [
   {
    "id": "99040",
    "name": "Silverstein",
-   "sp_monthly_listeners": 1664708,
-   "sp_monthly_listeners_30d": -37129,
-   "sp_followers": 945217,
-   "sp_followers_30d": 10488,
-   "ins_followers": 331543,
-   "ins_followers_30d": 11565,
-   "tiktok_followers": 102348,
-   "tiktok_followers_30d": 4931,
-   "ycs_subscribers": 228000,
-   "ycs_subscribers_30d": 2000,
-   "sp_monthly_listeners_30d_pct": -2.1817
+   "sp_monthly_listeners": 1662672,
+   "sp_monthly_listeners_30d": -38798,
+   "sp_followers": 946786,
+   "sp_followers_30d": 11022,
+   "ins_followers": 333533,
+   "ins_followers_30d": 11233,
+   "tiktok_followers": 103269,
+   "tiktok_followers_30d": 4887,
+   "ycs_subscribers": 229000,
+   "ycs_subscribers_30d": 3000,
+   "sp_monthly_listeners_30d_pct": -2.2803
   },
   {
    "id": "107586",
    "name": "The Plot In You",
-   "sp_monthly_listeners": 3247595,
-   "sp_monthly_listeners_30d": 119058,
-   "sp_followers": 777790,
-   "sp_followers_30d": 10874,
-   "ins_followers": 370270,
-   "ins_followers_30d": 14090,
-   "tiktok_followers": 195215,
-   "tiktok_followers_30d": 4581,
+   "sp_monthly_listeners": 3247365,
+   "sp_monthly_listeners_30d": 130941,
+   "sp_followers": 779245,
+   "sp_followers_30d": 11334,
+   "ins_followers": 371440,
+   "ins_followers_30d": 14586,
+   "tiktok_followers": 195656,
+   "tiktok_followers_30d": 4927,
    "ycs_subscribers": 177000,
    "ycs_subscribers_30d": 2000,
-   "sp_monthly_listeners_30d_pct": 3.8055
+   "sp_monthly_listeners_30d_pct": 4.2016
   },
   {
    "id": "29919",
    "name": "The Devil Wears Prada",
-   "sp_monthly_listeners": 1374974,
-   "sp_monthly_listeners_30d": 100207,
-   "sp_followers": 788708,
-   "sp_followers_30d": 5036,
-   "ins_followers": 307133,
-   "ins_followers_30d": 9020,
-   "tiktok_followers": 41379,
-   "tiktok_followers_30d": 205,
+   "sp_monthly_listeners": 1372572,
+   "sp_monthly_listeners_30d": 98269,
+   "sp_followers": 789516,
+   "sp_followers_30d": 5337,
+   "ins_followers": 308478,
+   "ins_followers_30d": 9297,
+   "tiktok_followers": 41415,
+   "tiktok_followers_30d": 236,
    "ycs_subscribers": 182000,
    "ycs_subscribers_30d": 1000,
-   "sp_monthly_listeners_30d_pct": 7.8608
+   "sp_monthly_listeners_30d_pct": 7.7116
   },
   {
    "id": "208422",
    "name": "We Came As Romans",
-   "sp_monthly_listeners": 2389103,
-   "sp_monthly_listeners_30d": 10555,
-   "sp_followers": 1021601,
-   "sp_followers_30d": 6077,
-   "ins_followers": 287571,
-   "ins_followers_30d": 1960,
-   "tiktok_followers": 65484,
-   "tiktok_followers_30d": 366,
-   "ycs_subscribers": 130000,
-   "ycs_subscribers_30d": 1000,
-   "sp_monthly_listeners_30d_pct": 0.4438
+   "sp_monthly_listeners": 2412222,
+   "sp_monthly_listeners_30d": 60643,
+   "sp_followers": 1022223,
+   "sp_followers_30d": 6156,
+   "ins_followers": 287383,
+   "ins_followers_30d": 1539,
+   "tiktok_followers": 65543,
+   "tiktok_followers_30d": 405,
+   "ycs_subscribers": 131000,
+   "ycs_subscribers_30d": 2000,
+   "sp_monthly_listeners_30d_pct": 2.5788
   },
   {
    "id": "1780",
    "name": "Saosin",
-   "sp_monthly_listeners": 1243971,
-   "sp_monthly_listeners_30d": -30292,
-   "sp_followers": 649983,
-   "sp_followers_30d": 6186,
-   "ins_followers": 225550,
-   "ins_followers_30d": 6238,
+   "sp_monthly_listeners": 1252908,
+   "sp_monthly_listeners_30d": -440,
+   "sp_followers": 650870,
+   "sp_followers_30d": 6408,
+   "ins_followers": 226419,
+   "ins_followers_30d": 6120,
    "tiktok_followers": null,
    "tiktok_followers_30d": null,
    "ycs_subscribers": 145000,
    "ycs_subscribers_30d": 2000,
-   "sp_monthly_listeners_30d_pct": -2.3772
+   "sp_monthly_listeners_30d_pct": -0.0351
   },
   {
    "id": "59542",
    "name": "Four Year Strong",
-   "sp_monthly_listeners": 300848,
-   "sp_monthly_listeners_30d": 7180,
-   "sp_followers": 276039,
-   "sp_followers_30d": 874,
-   "ins_followers": 111213,
-   "ins_followers_30d": 842,
-   "tiktok_followers": 6390,
-   "tiktok_followers_30d": 398,
-   "ycs_subscribers": 44500,
+   "sp_monthly_listeners": 301122,
+   "sp_monthly_listeners_30d": 5823,
+   "sp_followers": 276160,
+   "sp_followers_30d": 868,
+   "ins_followers": 111219,
+   "ins_followers_30d": 735,
+   "tiktok_followers": 6442,
+   "tiktok_followers_30d": 404,
+   "ycs_subscribers": 44600,
    "ycs_subscribers_30d": 200,
-   "sp_monthly_listeners_30d_pct": 2.4449
+   "sp_monthly_listeners_30d_pct": 1.9719
   },
   {
    "id": "1710599",
    "name": "Arm's Length",
-   "sp_monthly_listeners": 229118,
-   "sp_monthly_listeners_30d": 3944,
-   "sp_followers": 77926,
-   "sp_followers_30d": 919,
-   "ins_followers": 55776,
-   "ins_followers_30d": 434,
-   "tiktok_followers": 12233,
-   "tiktok_followers_30d": 52,
+   "sp_monthly_listeners": 230739,
+   "sp_monthly_listeners_30d": 5860,
+   "sp_followers": 78128,
+   "sp_followers_30d": 944,
+   "ins_followers": 55873,
+   "ins_followers_30d": 473,
+   "tiktok_followers": 12242,
+   "tiktok_followers_30d": 53,
    "ycs_subscribers": null,
    "ycs_subscribers_30d": null,
-   "sp_monthly_listeners_30d_pct": 1.7515
+   "sp_monthly_listeners_30d_pct": 2.6058
   },
   {
    "id": "470827",
    "name": "August Burns Red",
-   "sp_monthly_listeners": 707475,
-   "sp_monthly_listeners_30d": 24970,
-   "sp_followers": 823277,
-   "sp_followers_30d": 3442,
-   "ins_followers": 389882,
-   "ins_followers_30d": 2424,
-   "tiktok_followers": 84997,
-   "tiktok_followers_30d": 794,
-   "ycs_subscribers": 210000,
-   "ycs_subscribers_30d": 0,
-   "sp_monthly_listeners_30d_pct": 3.6586
+   "sp_monthly_listeners": 716942,
+   "sp_monthly_listeners_30d": 36910,
+   "sp_followers": 823790,
+   "sp_followers_30d": 3592,
+   "ins_followers": 390127,
+   "ins_followers_30d": 2444,
+   "tiktok_followers": 85369,
+   "tiktok_followers_30d": 1134,
+   "ycs_subscribers": 211000,
+   "ycs_subscribers_30d": 1000,
+   "sp_monthly_listeners_30d_pct": 5.4277
   },
   {
    "id": "555867",
    "name": "Drug Church",
-   "sp_monthly_listeners": 128499,
-   "sp_monthly_listeners_30d": 5178,
-   "sp_followers": 113167,
-   "sp_followers_30d": 822,
-   "ins_followers": 75775,
-   "ins_followers_30d": 433,
-   "tiktok_followers": 1597,
-   "tiktok_followers_30d": 16,
+   "sp_monthly_listeners": 127729,
+   "sp_monthly_listeners_30d": 4361,
+   "sp_followers": 113301,
+   "sp_followers_30d": 817,
+   "ins_followers": 75795,
+   "ins_followers_30d": 402,
+   "tiktok_followers": 1600,
+   "tiktok_followers_30d": 20,
    "ycs_subscribers": 2930,
-   "ycs_subscribers_30d": -10,
-   "sp_monthly_listeners_30d_pct": 4.1988
+   "ycs_subscribers_30d": 0,
+   "sp_monthly_listeners_30d_pct": 3.535
   },
   {
    "id": "66624",
    "name": "Intervals",
-   "sp_monthly_listeners": 236722,
-   "sp_monthly_listeners_30d": 27733,
-   "sp_followers": 231719,
-   "sp_followers_30d": 725,
-   "ins_followers": 165763,
-   "ins_followers_30d": 465,
+   "sp_monthly_listeners": 232534,
+   "sp_monthly_listeners_30d": 15353,
+   "sp_followers": 231820,
+   "sp_followers_30d": 728,
+   "ins_followers": 165705,
+   "ins_followers_30d": 385,
    "tiktok_followers": null,
    "tiktok_followers_30d": null,
    "ycs_subscribers": 117000,
    "ycs_subscribers_30d": 1000,
-   "sp_monthly_listeners_30d_pct": 13.2701
+   "sp_monthly_listeners_30d_pct": 7.0692
   },
   {
    "id": "484706",
    "name": "Like Moths To Flames",
-   "sp_monthly_listeners": 529052,
-   "sp_monthly_listeners_30d": -62161,
-   "sp_followers": 320526,
-   "sp_followers_30d": 2746,
-   "ins_followers": 98120,
-   "ins_followers_30d": 2953,
+   "sp_monthly_listeners": 517336,
+   "sp_monthly_listeners_30d": -66962,
+   "sp_followers": 320906,
+   "sp_followers_30d": 2714,
+   "ins_followers": 98307,
+   "ins_followers_30d": 2777,
    "tiktok_followers": null,
    "tiktok_followers_30d": null,
-   "ycs_subscribers": 8620,
-   "ycs_subscribers_30d": -10,
-   "sp_monthly_listeners_30d_pct": -10.5141
+   "ycs_subscribers": 8630,
+   "ycs_subscribers_30d": 0,
+   "sp_monthly_listeners_30d_pct": -11.4602
   },
   {
    "id": "155926",
    "name": "Miss May I",
-   "sp_monthly_listeners": 686324,
-   "sp_monthly_listeners_30d": -46829,
-   "sp_followers": 559617,
-   "sp_followers_30d": 2031,
-   "ins_followers": 171658,
-   "ins_followers_30d": 948,
-   "tiktok_followers": 16956,
-   "tiktok_followers_30d": 185,
+   "sp_monthly_listeners": 651205,
+   "sp_monthly_listeners_30d": -93204,
+   "sp_followers": 559912,
+   "sp_followers_30d": 1916,
+   "ins_followers": 171596,
+   "ins_followers_30d": 779,
+   "tiktok_followers": 16981,
+   "tiktok_followers_30d": 171,
    "ycs_subscribers": 49000,
-   "ycs_subscribers_30d": 400,
-   "sp_monthly_listeners_30d_pct": -6.3873
+   "ycs_subscribers_30d": 300,
+   "sp_monthly_listeners_30d_pct": -12.5205
   },
   {
    "id": "273408",
    "name": "Landon Tewers",
-   "sp_monthly_listeners": 174732,
-   "sp_monthly_listeners_30d": -3356,
-   "sp_followers": 79954,
-   "sp_followers_30d": 488,
-   "ins_followers": 86443,
-   "ins_followers_30d": 2313,
+   "sp_monthly_listeners": 173467,
+   "sp_monthly_listeners_30d": -3588,
+   "sp_followers": 80045,
+   "sp_followers_30d": 501,
+   "ins_followers": 86554,
+   "ins_followers_30d": 2207,
    "tiktok_followers": null,
    "tiktok_followers_30d": null,
    "ycs_subscribers": 59300,
    "ycs_subscribers_30d": 100,
-   "sp_monthly_listeners_30d_pct": -1.8845
+   "sp_monthly_listeners_30d_pct": -2.0265
   },
   {
    "id": "572295",
    "name": "Belmont",
-   "sp_monthly_listeners": 155904,
-   "sp_monthly_listeners_30d": -12707,
-   "sp_followers": 132026,
+   "sp_monthly_listeners": 155712,
+   "sp_monthly_listeners_30d": -11647,
+   "sp_followers": 132110,
    "sp_followers_30d": 576,
-   "ins_followers": 71594,
-   "ins_followers_30d": 97,
+   "ins_followers": 71569,
+   "ins_followers_30d": 51,
    "tiktok_followers": 13228,
-   "tiktok_followers_30d": 4,
-   "ycs_subscribers": 6900,
+   "tiktok_followers_30d": 1,
+   "ycs_subscribers": 6910,
    "ycs_subscribers_30d": 50,
-   "sp_monthly_listeners_30d_pct": -7.5363
+   "sp_monthly_listeners_30d_pct": -6.9593
   },
   {
    "id": "216347",
    "name": "Kingdom Of Giants",
-   "sp_monthly_listeners": 454053,
-   "sp_monthly_listeners_30d": -38224,
-   "sp_followers": 150881,
-   "sp_followers_30d": 2607,
-   "ins_followers": 52683,
-   "ins_followers_30d": 1302,
-   "tiktok_followers": 20333,
-   "tiktok_followers_30d": 514,
-   "ycs_subscribers": 11200,
-   "ycs_subscribers_30d": 500,
-   "sp_monthly_listeners_30d_pct": -7.7647
+   "sp_monthly_listeners": 457782,
+   "sp_monthly_listeners_30d": -28080,
+   "sp_followers": 151561,
+   "sp_followers_30d": 2951,
+   "ins_followers": 52951,
+   "ins_followers_30d": 1469,
+   "tiktok_followers": 20408,
+   "tiktok_followers_30d": 555,
+   "ycs_subscribers": 11300,
+   "ycs_subscribers_30d": 600,
+   "sp_monthly_listeners_30d_pct": -5.7794
   },
   {
    "id": "1460954",
    "name": "Second Harbour",
-   "sp_monthly_listeners": 33440,
-   "sp_monthly_listeners_30d": 4270,
-   "sp_followers": 12879,
-   "sp_followers_30d": 406,
-   "ins_followers": 30614,
-   "ins_followers_30d": 748,
-   "tiktok_followers": 4290,
-   "tiktok_followers_30d": 0,
-   "ycs_subscribers": 933,
-   "ycs_subscribers_30d": 28,
-   "sp_monthly_listeners_30d_pct": 14.6383
+   "sp_monthly_listeners": 40536,
+   "sp_monthly_listeners_30d": 9928,
+   "sp_followers": 13035,
+   "sp_followers_30d": 519,
+   "ins_followers": 30713,
+   "ins_followers_30d": 818,
+   "tiktok_followers": 4597,
+   "tiktok_followers_30d": 566,
+   "ycs_subscribers": 931,
+   "ycs_subscribers_30d": 22,
+   "sp_monthly_listeners_30d_pct": 32.436
   },
   {
    "id": "8475583",
    "name": "Spite House",
-   "sp_monthly_listeners": 22730,
-   "sp_monthly_listeners_30d": -2493,
-   "sp_followers": 14141,
-   "sp_followers_30d": 220,
-   "ins_followers": 9085,
-   "ins_followers_30d": 220,
+   "sp_monthly_listeners": 22052,
+   "sp_monthly_listeners_30d": -3285,
+   "sp_followers": 14170,
+   "sp_followers_30d": 196,
+   "ins_followers": 9096,
+   "ins_followers_30d": 167,
    "tiktok_followers": null,
    "tiktok_followers_30d": null,
    "ycs_subscribers": null,
    "ycs_subscribers_30d": null,
-   "sp_monthly_listeners_30d_pct": -9.8838
+   "sp_monthly_listeners_30d_pct": -12.9652
   },
   {
    "id": "59508",
    "name": "Bearings",
-   "sp_monthly_listeners": 62259,
-   "sp_monthly_listeners_30d": -4432,
-   "sp_followers": 41253,
-   "sp_followers_30d": 195,
-   "ins_followers": 34925,
-   "ins_followers_30d": -83,
-   "tiktok_followers": 5652,
-   "tiktok_followers_30d": -3,
+   "sp_monthly_listeners": 62815,
+   "sp_monthly_listeners_30d": -3086,
+   "sp_followers": 41301,
+   "sp_followers_30d": 212,
+   "ins_followers": 34889,
+   "ins_followers_30d": -113,
+   "tiktok_followers": 5653,
+   "tiktok_followers_30d": 0,
    "ycs_subscribers": null,
    "ycs_subscribers_30d": null,
-   "sp_monthly_listeners_30d_pct": -6.6456
+   "sp_monthly_listeners_30d_pct": -4.6828
   },
   {
    "id": "385700",
    "name": "Acres",
-   "sp_monthly_listeners": 270569,
-   "sp_monthly_listeners_30d": 27248,
-   "sp_followers": 63141,
-   "sp_followers_30d": 848,
-   "ins_followers": 22693,
-   "ins_followers_30d": 336,
-   "tiktok_followers": 54511,
-   "tiktok_followers_30d": 13,
+   "sp_monthly_listeners": 269149,
+   "sp_monthly_listeners_30d": 22600,
+   "sp_followers": 63271,
+   "sp_followers_30d": 856,
+   "ins_followers": 22706,
+   "ins_followers_30d": 0,
+   "tiktok_followers": 54518,
+   "tiktok_followers_30d": 0,
    "ycs_subscribers": 7030,
    "ycs_subscribers_30d": 10,
-   "sp_monthly_listeners_30d_pct": 11.1984
+   "sp_monthly_listeners_30d_pct": 9.2881
   },
   {
    "id": "145507",
    "name": "Rarity",
-   "sp_monthly_listeners": 47715,
-   "sp_monthly_listeners_30d": 2581,
-   "sp_followers": 35574,
-   "sp_followers_30d": 127,
-   "ins_followers": 10775,
-   "ins_followers_30d": -29,
+   "sp_monthly_listeners": 48664,
+   "sp_monthly_listeners_30d": 3171,
+   "sp_followers": 35595,
+   "sp_followers_30d": 87,
+   "ins_followers": 10790,
+   "ins_followers_30d": -9,
    "tiktok_followers": null,
    "tiktok_followers_30d": null,
    "ycs_subscribers": 3270,
    "ycs_subscribers_30d": 10,
-   "sp_monthly_listeners_30d_pct": 5.7185
+   "sp_monthly_listeners_30d_pct": 6.9703
   },
   {
    "id": "9920273",
@@ -320,32 +320,32 @@
   {
    "id": "866342",
    "name": "House & Home",
-   "sp_monthly_listeners": 32873,
-   "sp_monthly_listeners_30d": -1376,
-   "sp_followers": 30413,
-   "sp_followers_30d": 200,
-   "ins_followers": 18464,
-   "ins_followers_30d": 141,
+   "sp_monthly_listeners": 32278,
+   "sp_monthly_listeners_30d": -1642,
+   "sp_followers": 30447,
+   "sp_followers_30d": 211,
+   "ins_followers": 18480,
+   "ins_followers_30d": 144,
    "tiktok_followers": 340,
    "tiktok_followers_30d": 1,
    "ycs_subscribers": null,
    "ycs_subscribers_30d": null,
-   "sp_monthly_listeners_30d_pct": -4.0176
+   "sp_monthly_listeners_30d_pct": -4.8408
   },
   {
    "id": "10907298",
    "name": "SAVE US",
-   "sp_monthly_listeners": 629770,
-   "sp_monthly_listeners_30d": 171382,
-   "sp_followers": 46103,
-   "sp_followers_30d": 4733,
-   "ins_followers": 15975,
-   "ins_followers_30d": 2000,
+   "sp_monthly_listeners": 607123,
+   "sp_monthly_listeners_30d": 132822,
+   "sp_followers": 46454,
+   "sp_followers_30d": 4275,
+   "ins_followers": 16120,
+   "ins_followers_30d": 1805,
    "tiktok_followers": null,
    "tiktok_followers_30d": null,
-   "ycs_subscribers": 3900,
-   "ycs_subscribers_30d": 250,
-   "sp_monthly_listeners_30d_pct": 37.388
+   "ycs_subscribers": 3920,
+   "ycs_subscribers_30d": 220,
+   "sp_monthly_listeners_30d_pct": 28.0037
   },
   {
    "id": "9455958",
@@ -354,8 +354,8 @@
    "sp_monthly_listeners_30d": -401,
    "sp_followers": 49021,
    "sp_followers_30d": 140,
-   "ins_followers": 138539,
-   "ins_followers_30d": -354,
+   "ins_followers": 138480,
+   "ins_followers_30d": -356,
    "tiktok_followers": null,
    "tiktok_followers_30d": null,
    "ycs_subscribers": 92200,
@@ -364,41 +364,6 @@
   }
  ],
  "shows": [
-  {
-   "event_id": "108369253",
-   "artist_id": "1780",
-   "day": "2026-11-17",
-   "city": "Milwaukee, WI",
-   "venue": "The Rave / Eagles Club"
-  },
-  {
-   "event_id": "108369256",
-   "artist_id": "1780",
-   "day": "2026-11-18",
-   "city": "Minneapolis, MN",
-   "venue": "The Fillmore Minneapolis"
-  },
-  {
-   "event_id": "108369262",
-   "artist_id": "1780",
-   "day": "2026-11-20",
-   "city": "Denver, CO",
-   "venue": "Summit Music Hall"
-  },
-  {
-   "event_id": "108369266",
-   "artist_id": "1780",
-   "day": "2026-11-21",
-   "city": "Salt Lake City, UT",
-   "venue": "The Complex"
-  },
-  {
-   "event_id": "108369268",
-   "artist_id": "1780",
-   "day": "2026-11-22",
-   "city": "Boise, ID",
-   "venue": "Knitting Factory"
-  },
   {
    "event_id": "108369270",
    "artist_id": "1780",
@@ -428,60 +393,32 @@
    "venue": "SOMA"
   },
   {
-   "event_id": "1039212634",
+   "event_id": "1040302487",
    "artist_id": "29919",
-   "day": "2026-11-18",
-   "city": "Portland, ME",
-   "venue": "Cross Insurance Arena"
+   "day": "2026-12-02",
+   "city": "Adelaide, Australia",
+   "venue": "Lion Arts Factory"
   },
   {
-   "event_id": "1039219505",
+   "event_id": "1039956310",
    "artist_id": "29919",
-   "day": "2026-11-19",
-   "city": "Newark, NJ",
-   "venue": "Prudential Center"
+   "day": "2026-12-04",
+   "city": "Flemington, Australia",
+   "venue": "Flemington Racecourse"
   },
   {
-   "event_id": "1039214266",
+   "event_id": "1039957643",
    "artist_id": "29919",
-   "day": "2026-11-20",
-   "city": "Pittsburgh, PA",
-   "venue": "PPG Paints Arena"
+   "day": "2026-12-05",
+   "city": "Sydney Olympic Park, Australia",
+   "venue": "Sydney Showground"
   },
   {
-   "event_id": "108706212",
-   "artist_id": "99040",
-   "day": "2026-11-17",
-   "city": "Spokane, WA",
-   "venue": "Knitting Factory - Spokane"
-  },
-  {
-   "event_id": "108706215",
-   "artist_id": "99040",
-   "day": "2026-11-18",
-   "city": "Portland, OR",
-   "venue": "McMenamins Crystal Ballroom"
-  },
-  {
-   "event_id": "108706217",
-   "artist_id": "99040",
-   "day": "2026-11-19",
-   "city": "Wheatland, CA",
-   "venue": "Hard Rock Live Sacramento"
-  },
-  {
-   "event_id": "108706219",
-   "artist_id": "99040",
-   "day": "2026-11-21",
-   "city": "Riverside, CA",
-   "venue": "Riverside Municipal Auditorium"
-  },
-  {
-   "event_id": "108706221",
-   "artist_id": "99040",
-   "day": "2026-11-22",
-   "city": "Los Angeles, CA",
-   "venue": "The Wiltern"
+   "event_id": "1039958416",
+   "artist_id": "29919",
+   "day": "2026-12-06",
+   "city": "Brisbane, Australia",
+   "venue": "Brisbane Showgrounds"
   },
   {
    "event_id": "108706225",
@@ -519,39 +456,32 @@
    "venue": "The Ritz"
   },
   {
-   "event_id": "108759199",
-   "artist_id": "155926",
-   "day": "2026-11-18",
-   "city": "Charlotte, NC",
-   "venue": "The Underground"
+   "event_id": "108706238",
+   "artist_id": "99040",
+   "day": "2026-12-02",
+   "city": "Baltimore, MD",
+   "venue": "Nevermore Hall"
   },
   {
-   "event_id": "108759204",
-   "artist_id": "155926",
-   "day": "2026-11-19",
-   "city": "Charleston, SC",
-   "venue": "Music Farm"
+   "event_id": "108706242",
+   "artist_id": "99040",
+   "day": "2026-12-04",
+   "city": "Philadelphia, PA",
+   "venue": "The Fillmore Philadelphia"
   },
   {
-   "event_id": "108759217",
-   "artist_id": "155926",
-   "day": "2026-11-20",
-   "city": "Tampa, FL",
-   "venue": "The Orpheum"
+   "event_id": "108706244",
+   "artist_id": "99040",
+   "day": "2026-12-05",
+   "city": "Cleveland, OH",
+   "venue": "Agora Theater & Ballroom"
   },
   {
-   "event_id": "108759223",
-   "artist_id": "155926",
-   "day": "2026-11-21",
-   "city": "West Palm Beach, FL",
-   "venue": "The Banyan Live"
-  },
-  {
-   "event_id": "108759230",
-   "artist_id": "155926",
-   "day": "2026-11-22",
-   "city": "Jacksonville, FL",
-   "venue": "The Albatross"
+   "event_id": "108782981",
+   "artist_id": "99040",
+   "day": "2026-12-06",
+   "city": "Chicago, IL",
+   "venue": "Riviera Theatre"
   },
   {
    "event_id": "108759238",
@@ -559,13 +489,6 @@
    "day": "2026-11-24",
    "city": "Destin, FL",
    "venue": "CLUB LA"
-  },
-  {
-   "event_id": "108759243",
-   "artist_id": "155926",
-   "day": "2026-11-25",
-   "city": "New Orleans, LA",
-   "venue": "House of Blues New Orleans"
   },
   {
    "event_id": "108759248",
@@ -596,39 +519,39 @@
    "venue": "The Ector Theatre"
   },
   {
-   "event_id": "108508824",
-   "artist_id": "208422",
-   "day": "2026-11-17",
-   "city": "Buffalo, NY",
-   "venue": "Buffalo RiverWorks"
+   "event_id": "108759283",
+   "artist_id": "155926",
+   "day": "2026-12-02",
+   "city": "Albuquerque, NM",
+   "venue": "Sunshine Theater"
   },
   {
-   "event_id": "108508828",
-   "artist_id": "208422",
-   "day": "2026-11-18",
-   "city": "Huntington, NY",
-   "venue": "The Paramount"
+   "event_id": "108759286",
+   "artist_id": "155926",
+   "day": "2026-12-03",
+   "city": "Mesa, AZ",
+   "venue": "The Nile Theater"
   },
   {
-   "event_id": "108508832",
-   "artist_id": "208422",
-   "day": "2026-11-20",
-   "city": "Silver Spring, MD",
-   "venue": "The Fillmore Silver Spring"
+   "event_id": "108759290",
+   "artist_id": "155926",
+   "day": "2026-12-04",
+   "city": "Pomona, CA",
+   "venue": "The Glass House"
   },
   {
-   "event_id": "108508833",
-   "artist_id": "208422",
-   "day": "2026-11-21",
-   "city": "Philadelphia, PA",
-   "venue": "Franklin Music Hall"
+   "event_id": "108759291",
+   "artist_id": "155926",
+   "day": "2026-12-05",
+   "city": "Fresno, CA",
+   "venue": "Fulton 55"
   },
   {
-   "event_id": "108508836",
-   "artist_id": "208422",
-   "day": "2026-11-22",
-   "city": "Norfolk, VA",
-   "venue": "The NorVa"
+   "event_id": "108759294",
+   "artist_id": "155926",
+   "day": "2026-12-06",
+   "city": "Roseville, CA",
+   "venue": "Goldfield Trading Post Roseville"
   },
   {
    "event_id": "108508841",
@@ -666,34 +589,6 @@
    "venue": "The Mill & Mine"
   },
   {
-   "event_id": "108734465",
-   "artist_id": "216347",
-   "day": "2026-11-18",
-   "city": "Denver, CO",
-   "venue": "HQ"
-  },
-  {
-   "event_id": "108734482",
-   "artist_id": "216347",
-   "day": "2026-11-20",
-   "city": "Lawrence, KS",
-   "venue": "Bottleneck"
-  },
-  {
-   "event_id": "108734461",
-   "artist_id": "216347",
-   "day": "2026-11-21",
-   "city": "St. Louis, MO",
-   "venue": "Off Broadway"
-  },
-  {
-   "event_id": "108734480",
-   "artist_id": "216347",
-   "day": "2026-11-22",
-   "city": "Chicago, IL",
-   "venue": "Sub T"
-  },
-  {
    "event_id": "108734479",
    "artist_id": "216347",
    "day": "2026-11-24",
@@ -725,8 +620,8 @@
    "event_id": "108734481",
    "artist_id": "216347",
    "day": "2026-11-29",
-   "city": "Montreal, QC",
-   "venue": "Petit Campus"
+   "city": "Montréal, QC",
+   "venue": "Café Campus"
   },
   {
    "event_id": "108734469",
@@ -736,25 +631,32 @@
    "venue": "Gramercy Park"
   },
   {
-   "event_id": "108509138",
-   "artist_id": "470827",
-   "day": "2026-11-17",
-   "city": "Vancouver, BC",
-   "venue": "PNE Forum"
+   "event_id": "108734485",
+   "artist_id": "216347",
+   "day": "2026-12-02",
+   "city": "Worcester, MA",
+   "venue": "Palladium"
   },
   {
-   "event_id": "108509140",
-   "artist_id": "470827",
-   "day": "2026-11-19",
-   "city": "Salt Lake City, UT",
-   "venue": "The Union Event Center"
+   "event_id": "108734478",
+   "artist_id": "216347",
+   "day": "2026-12-04",
+   "city": "Asbury Park, NJ",
+   "venue": "House Of Independents"
   },
   {
-   "event_id": "108505853",
-   "artist_id": "470827",
-   "day": "2026-11-21",
-   "city": "Denver, CO",
-   "venue": "Fillmore Auditorium"
+   "event_id": "108734472",
+   "artist_id": "216347",
+   "day": "2026-12-05",
+   "city": "Virginia Beach, VA",
+   "venue": "The Annex"
+  },
+  {
+   "event_id": "108734483",
+   "artist_id": "216347",
+   "day": "2026-12-06",
+   "city": "Greensboro, NC",
+   "venue": "Hangar 1819"
   },
   {
    "event_id": "108505865",
@@ -806,39 +708,32 @@
    "venue": "The Fillmore Philadelphia"
   },
   {
-   "event_id": "108362877",
-   "artist_id": "484706",
-   "day": "2026-11-17",
-   "city": "Milwaukee, WI",
-   "venue": "The Rave / Eagles Club"
+   "event_id": "108355294",
+   "artist_id": "470827",
+   "day": "2026-12-03",
+   "city": "Lancaster, PA",
+   "venue": "Lancaster County Convention Center"
   },
   {
-   "event_id": "108362870",
-   "artist_id": "484706",
-   "day": "2026-11-18",
-   "city": "Minneapolis, MN",
-   "venue": "The Fillmore Minneapolis"
+   "event_id": "108505928",
+   "artist_id": "470827",
+   "day": "2026-12-04",
+   "city": "Cincinnati, OH",
+   "venue": "The Andrew J Brady Music Center"
   },
   {
-   "event_id": "108362876",
-   "artist_id": "484706",
-   "day": "2026-11-20",
-   "city": "Denver, CO",
-   "venue": "Summit Music Hall"
+   "event_id": "108505939",
+   "artist_id": "470827",
+   "day": "2026-12-05",
+   "city": "Indianapolis, IN",
+   "venue": "Egyptian Room at Old National Centre"
   },
   {
-   "event_id": "108362883",
-   "artist_id": "484706",
-   "day": "2026-11-21",
-   "city": "Salt Lake City, UT",
-   "venue": "Rockwell at The Complex"
-  },
-  {
-   "event_id": "108362879",
-   "artist_id": "484706",
-   "day": "2026-11-22",
-   "city": "Boise, ID",
-   "venue": "Knitting Factory"
+   "event_id": "108505946",
+   "artist_id": "470827",
+   "day": "2026-12-06",
+   "city": "Detroit, MI",
+   "venue": "The Fillmore Detroit"
   },
   {
    "event_id": "108362885",
@@ -876,32 +771,39 @@
    "venue": "Paradise Rock Club"
   },
   {
-   "event_id": "1038983741",
-   "artist_id": "10907298",
-   "day": "2026-11-17",
-   "city": "Milwaukee, WI",
-   "venue": "The Rave / Eagles Club"
+   "event_id": "108785298",
+   "artist_id": "8475583",
+   "day": "2026-12-02",
+   "city": "Tilburg, Netherlands",
+   "venue": "Cultuurfabriek Hall of Fame"
   },
   {
-   "event_id": "1038989908",
-   "artist_id": "10907298",
-   "day": "2026-11-18",
-   "city": "Minneapolis, MN",
-   "venue": "The Fillmore Minneapolis"
+   "event_id": "108785306",
+   "artist_id": "8475583",
+   "day": "2026-12-04",
+   "city": "Utrecht, Netherlands",
+   "venue": "dB's"
   },
   {
-   "event_id": "1038990819",
-   "artist_id": "10907298",
-   "day": "2026-11-20",
-   "city": "Denver, CO",
-   "venue": "Summit Music Hall"
+   "event_id": "108785313",
+   "artist_id": "8475583",
+   "day": "2026-12-05",
+   "city": "Hamburg, Germany",
+   "venue": "Gängeviertel"
   },
   {
-   "event_id": "1038990745",
-   "artist_id": "10907298",
-   "day": "2026-11-22",
-   "city": "Boise, ID",
-   "venue": "Knitting Factory"
+   "event_id": "108785322",
+   "artist_id": "8475583",
+   "day": "2026-12-06",
+   "city": "Münster, Germany",
+   "venue": "Skaters Palace"
+  },
+  {
+   "event_id": "108784082",
+   "artist_id": "8475583",
+   "day": "2026-12-07",
+   "city": "Berlin, Germany",
+   "venue": "Cassiopeia"
   }
  ]
 }
