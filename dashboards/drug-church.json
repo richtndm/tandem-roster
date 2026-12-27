@@ -69,26 +69,6 @@
  },
  "shows": [
   {
-   "day": "2026-11-10",
-   "city": "Cudahy, WI",
-   "venue": "X-Ray Arcade"
-  },
-  {
-   "day": "2026-11-11",
-   "city": "Indianapolis, IN",
-   "venue": "Black Circle"
-  },
-  {
-   "day": "2026-11-12",
-   "city": "Toledo, OH",
-   "venue": "The Abyss"
-  },
-  {
-   "day": "2026-11-13",
-   "city": "Rochester, NY",
-   "venue": "The Montage Music Hall"
-  },
-  {
    "day": "2027-02-26",
    "city": "Brisbane, Australia",
    "venue": "The Tivoli"
@@ -237,6 +217,11 @@
    "day": "2027-04-30",
    "city": "Boston, MA",
    "venue": "House of Blues"
+  },
+  {
+   "day": "2027-06-18",
+   "city": "Manchester, UK",
+   "venue": "B.E.C. Arena (Outbreak)"
   }
  ]
 }

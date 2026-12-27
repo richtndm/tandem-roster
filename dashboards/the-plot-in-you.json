@@ -69,6 +69,16 @@
  },
  "shows": [
   {
+   "day": "2027-01-28",
+   "city": "Lexington, KY",
+   "venue": "The Rail"
+  },
+  {
+   "day": "2027-01-29",
+   "city": "East Moline, IL",
+   "venue": "The Rust Belt"
+  },
+  {
    "day": "2027-01-30",
    "city": "La Crosse, WI",
    "venue": "La Crosse Center"

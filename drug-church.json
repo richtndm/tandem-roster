@@ -1,288 +1,306 @@
 {
- "generated": "2026-11-06T03:18:09.430Z",
+ "generated": "2026-12-27T20:59:12.237Z",
  "artist": {
   "id": "555867",
   "name": "Drug Church"
  },
  "metrics": {
   "airplay_streams": {
-   "value": 1455,
-   "d7": 5,
-   "d7pct": 0.3448,
-   "d30": 11,
-   "d30pct": 0.7618,
-   "d60": 31,
-   "d60pct": 2.18
+   "value": 1472,
+   "d7": 2,
+   "d7pct": 0.1361,
+   "d30": 12,
+   "d30pct": 0.8219,
+   "d60": 23,
+   "d60pct": 1.5873
   },
   "deezer_ed_playlist_total_reach": {
-   "value": 60740,
-   "d7": 7,
-   "d7pct": 0.0115,
-   "d30": 32,
-   "d30pct": 0.0527,
-   "d60": 84,
-   "d60pct": 0.1385
+   "value": 60777,
+   "d7": 5,
+   "d7pct": 0.0082,
+   "d30": 19,
+   "d30pct": 0.0313,
+   "d60": 45,
+   "d60pct": 0.0741
   },
   "deezer_fans": {
-   "value": 4171,
-   "d7": 17,
-   "d7pct": 0.4092,
-   "d30": 66,
-   "d30pct": 1.6078,
-   "d60": 142,
-   "d60pct": 3.5359
+   "value": 4292,
+   "d7": 12,
+   "d7pct": 0.2804,
+   "d30": 71,
+   "d30pct": 1.6821,
+   "d60": 138,
+   "d60pct": 3.3245
   },
   "deezer_playlist_total_reach": {
-   "value": 61323,
-   "d7": 7,
-   "d7pct": 0.0114,
-   "d30": 32,
-   "d30pct": 0.0522,
-   "d60": 83,
-   "d60pct": 0.1355
+   "value": 61360,
+   "d7": 5,
+   "d7pct": 0.0081,
+   "d30": 19,
+   "d30pct": 0.031,
+   "d60": 45,
+   "d60pct": 0.0734
   },
   "ins_followers": {
-   "value": 75433,
-   "d7": 44,
-   "d7pct": 0.0584,
-   "d30": 391,
-   "d30pct": 0.5216,
-   "d60": 1749,
-   "d60pct": 2.374
+   "value": 76191,
+   "d7": 253,
+   "d7pct": 0.3332,
+   "d30": 353,
+   "d30pct": 0.4655,
+   "d60": 792,
+   "d60pct": 1.0506
   },
   "pandora_lifetime_streams": {
-   "value": 816402,
-   "d7": 1694,
-   "d7pct": 0.2079,
-   "d30": 11268,
-   "d30pct": 1.3995,
-   "d60": 23655,
-   "d60pct": 2.9927
-  },
-  "pandora_listeners_28_day": {
-   "value": 2571,
-   "d7": 28,
-   "d7pct": 1.1011,
-   "d30": 486,
-   "d30pct": 23.3094,
-   "d60": 469,
-   "d60pct": 22.0498
-  },
-  "sp_followers": {
-   "value": 112681,
-   "d7": 178,
-   "d7pct": 0.1582,
-   "d30": 797,
-   "d30pct": 0.7123,
-   "d60": 1966,
-   "d60pct": 1.7773
-  },
-  "sp_monthly_listeners": {
-   "value": 125674,
-   "d7": 1696,
-   "d7pct": 1.368,
-   "d30": 843,
-   "d30pct": 0.6753,
-   "d60": 1234,
-   "d60pct": 0.9976
-  },
-  "spotify_ed_playlist_total_reach": {
-   "value": 1102744,
-   "d7": 190,
-   "d7pct": 0.0172,
-   "d30": -16667,
-   "d30pct": -1.4889,
-   "d60": -15110,
-   "d60pct": -1.3518
-  },
-  "spotify_playlist_count": {
-   "value": 18248,
-   "d7": 15,
-   "d7pct": 0.0823,
-   "d30": 82,
-   "d30pct": 0.4514,
-   "d60": 110,
-   "d60pct": 0.6068
-  },
-  "tiktok_followers": {
-   "value": 1588,
-   "d7": 8,
-   "d7pct": 0.5063,
-   "d30": 12,
-   "d30pct": 0.7614,
-   "d60": 34,
-   "d60pct": 2.2021
-  },
-  "tiktok_top_video_comments": {
-   "value": 5995,
-   "d7": 50,
-   "d7pct": 0.841,
-   "d30": 48,
-   "d30pct": 0.8071,
-   "d60": -153,
-   "d60pct": -2.509
-  },
-  "tiktok_top_video_views": {
-   "value": 5730010,
-   "d7": 10732,
-   "d7pct": 0.1876,
-   "d30": 11015,
-   "d30pct": 0.1926,
-   "d60": 1851,
-   "d60pct": 0.0324
-  },
-  "tiktok_track_posts": {
-   "value": 1137,
-   "d7": 29,
-   "d7pct": 2.6173,
-   "d30": 36,
-   "d30pct": 3.2698,
-   "d60": 29,
-   "d60pct": 2.6802
-  },
-  "ycs_views": {
-   "value": 1880576,
-   "d7": 17739,
-   "d7pct": 0.9523,
-   "d30": 81700,
-   "d30pct": 4.5417,
-   "d60": 191372,
-   "d60pct": 11.4118
-  },
-  "spotify_playlist_total_reach": {
-   "value": 2781382,
-   "d7": -3346,
-   "d7pct": -0.1202,
-   "d30": -6139,
-   "d30pct": -0.2202,
-   "d60": -3348,
-   "d60pct": -0.1202
-  },
-  "ws_views": {
-   "value": 74,
-   "d7": -270,
-   "d7pct": -45.1505,
-   "d30": -1711,
-   "d30pct": -42.4145,
-   "d60": 4444,
-   "d60pct": 179.7008
-  },
-  "youtube_daily_video_views": {
-   "value": 3601,
-   "d7": -18171,
-   "d7pct": -72.1616,
-   "d30": -37254,
-   "d30pct": -30.3483,
-   "d60": 14774,
-   "d60pct": 6.88
-  },
-  "amazon_ed_playlist_count": {
-   "value": 24,
-   "d7": 0,
-   "d7pct": 0,
-   "d30": 1,
-   "d30pct": 4.3478,
-   "d60": 7,
-   "d60pct": 41.1765
-  },
-  "amazon_playlist_count": {
-   "value": 24,
-   "d7": 0,
-   "d7pct": 0,
-   "d30": 1,
-   "d30pct": 4.3478,
-   "d60": 7,
-   "d60pct": 41.1765
+   "value": 835089,
+   "d7": 1152,
+   "d7pct": 0.1381,
+   "d30": 13953,
+   "d30pct": 1.6992,
+   "d60": 21393,
+   "d60pct": 2.6298
   },
   "shazam_count": {
-   "value": 23492,
-   "d7": 0,
-   "d7pct": 0,
-   "d30": 3,
-   "d30pct": 0.0128,
-   "d60": 13,
-   "d60pct": 0.0554
+   "value": 24483,
+   "d7": 2,
+   "d7pct": 0.0082,
+   "d30": 39,
+   "d30pct": 0.1595,
+   "d60": 209,
+   "d60pct": 0.861
   },
   "siriusxm_streams": {
-   "value": 1235,
+   "value": 1243,
+   "d7": 1,
+   "d7pct": 0.0805,
+   "d30": 4,
+   "d30pct": 0.3228,
+   "d60": 9,
+   "d60pct": 0.7293
+  },
+  "sp_followers": {
+   "value": 114185,
+   "d7": 214,
+   "d7pct": 0.1878,
+   "d30": 791,
+   "d30pct": 0.6976,
+   "d60": 1684,
+   "d60pct": 1.4971
+  },
+  "spotify_ed_playlist_total_reach": {
+   "value": 629586,
+   "d7": 166,
+   "d7pct": 0.0264,
+   "d30": 852,
+   "d30pct": 0.1355,
+   "d60": -472931,
+   "d60pct": -42.8962
+  },
+  "spotify_playlist_count": {
+   "value": 18471,
+   "d7": 22,
+   "d7pct": 0.1192,
+   "d30": 76,
+   "d30pct": 0.4132,
+   "d60": 241,
+   "d60pct": 1.3224
+  },
+  "spotify_playlist_total_reach": {
+   "value": 2402418,
+   "d7": 4805,
+   "d7pct": 0.2004,
+   "d30": 112286,
+   "d30pct": 4.903,
+   "d60": -377487,
+   "d60pct": -13.5795
+  },
+  "tiktok_followers": {
+   "value": 1606,
+   "d7": 1,
+   "d7pct": 0.0623,
+   "d30": 3,
+   "d30pct": 0.1871,
+   "d60": 24,
+   "d60pct": 1.518
+  },
+  "tiktok_likes": {
+   "value": 1255,
+   "d7": 4,
+   "d7pct": 0.3197,
+   "d30": 9,
+   "d30pct": 0.7223,
+   "d60": 20,
+   "d60pct": 1.6247
+  },
+  "ws_views": {
+   "value": 70,
+   "d7": 72,
+   "d7pct": 17.9104,
+   "d30": 482,
+   "d30pct": 34.3795,
+   "d60": -3852,
+   "d60pct": -53.3075
+  },
+  "ycs_views": {
+   "value": 2007398,
+   "d7": 17119,
+   "d7pct": 0.8601,
+   "d30": 67080,
+   "d30pct": 3.4572,
+   "d60": 149946,
+   "d60pct": 8.0791
+  },
+  "facebook_followers": {
+   "value": 28346,
+   "d7": -2,
+   "d7pct": -0.0071,
+   "d30": -16,
+   "d30pct": -0.0564,
+   "d60": 319,
+   "d60pct": 1.1393
+  },
+  "fs_likes": {
+   "value": 28346,
+   "d7": -2,
+   "d7pct": -0.0071,
+   "d30": -16,
+   "d30pct": -0.0564,
+   "d60": 319,
+   "d60pct": 1.1393
+  },
+  "fs_talks": {
+   "value": 0,
+   "d7": -7,
+   "d7pct": -100,
+   "d30": -101,
+   "d30pct": -63.125,
+   "d60": -236,
+   "d60pct": -50.1062
+  },
+  "pandora_listeners_28_day": {
+   "value": 1796,
+   "d7": -61,
+   "d7pct": -3.2849,
+   "d30": -321,
+   "d30pct": -15.163,
+   "d60": -671,
+   "d60pct": -27.1221
+  },
+  "pandora_stations_added": {
+   "value": 1,
+   "d7": -1,
+   "d7pct": -50,
+   "d30": 0,
+   "d30pct": 0,
+   "d60": -1,
+   "d60pct": -50
+  },
+  "sp_monthly_listeners": {
+   "value": 116338,
+   "d7": -1438,
+   "d7pct": -1.221,
+   "d30": -8206,
+   "d30pct": -6.5888,
+   "d60": -6643,
+   "d60pct": -5.3847
+  },
+  "tiktok_top_video_views": {
+   "value": 5733467,
    "d7": 0,
    "d7pct": 0,
-   "d30": 2,
-   "d30pct": 0.1622,
-   "d60": 16,
-   "d60pct": 1.3126
+   "d30": 29,
+   "d30pct": 0.0005,
+   "d60": 14189,
+   "d60pct": 0.2481
   },
-  "youtube_playlist_total_reach": {
-   "value": 42047,
+  "tiktok_track_posts": {
+   "value": 1234,
    "d7": 0,
    "d7pct": 0,
    "d30": 15,
-   "d30pct": 0.0357,
-   "d60": 25,
-   "d60pct": 0.0595
+   "d30pct": 1.2305,
+   "d60": 126,
+   "d60pct": 11.3718
   },
-  "fs_talks": {
-   "value": 16,
+  "youtube_playlist_total_reach": {
+   "value": 1954586,
    "d7": 0,
    "d7pct": 0,
-   "d30": -127,
-   "d30pct": -72.9885,
-   "d60": 245,
-   "d60pct": 101.2397
-  },
-  "sp_popularity": {
-   "value": 44,
-   "d7": 0,
-   "d7pct": 0,
-   "d30": -1,
-   "d30pct": -2.2222,
-   "d60": 0,
-   "d60pct": 0
-  },
-  "spotify_ed_playlist_count": {
-   "value": 7,
-   "d7": 0,
-   "d7pct": 0,
-   "d30": -1,
-   "d30pct": -12.5,
-   "d60": -2,
-   "d60pct": -22.2222
-  },
-  "tiktok_likes": {
-   "value": 1231,
-   "d7": 0,
-   "d7pct": 0,
-   "d30": -39,
-   "d30pct": -3.0709,
-   "d60": -20,
-   "d60pct": -1.5974
+   "d30": 1912523,
+   "d30pct": 4546.806,
+   "d60": 1912539,
+   "d60pct": 4548.5742
   },
   "ycs_subscribers": {
-   "value": 2930,
+   "value": 2920,
    "d7": 0,
    "d7pct": 0,
    "d30": -10,
-   "d30pct": -0.3401,
-   "d60": -20,
-   "d60pct": -0.678
+   "d30pct": -0.3413,
+   "d60": -10,
+   "d60pct": -0.3413
+  },
+  "youtube_ed_playlist_count": {
+   "value": 1,
+   "d7": 0,
+   "d7pct": 0,
+   "d30": -1,
+   "d30pct": -50,
+   "d60": -1,
+   "d60pct": -50
+  },
+  "tiktok_top_video_comments": {
+   "value": 6029,
+   "d7": 0,
+   "d7pct": 0,
+   "d30": 0,
+   "d30pct": 0,
+   "d60": 84,
+   "d60pct": 1.413
+  },
+  "amazon_ed_playlist_count": {
+   "value": 18,
+   "d7": 0,
+   "d7pct": 0,
+   "d30": 0,
+   "d30pct": 0,
+   "d60": -6,
+   "d60pct": -25
+  },
+  "amazon_playlist_count": {
+   "value": 18,
+   "d7": 0,
+   "d7pct": 0,
+   "d30": 0,
+   "d30pct": 0,
+   "d60": -6,
+   "d60pct": -25
   },
   "itunes_ed_playlist_count": {
-   "value": 12,
+   "value": 11,
    "d7": 0,
    "d7pct": 0,
    "d30": 0,
    "d30pct": 0,
-   "d60": 1,
-   "d60pct": 9.0909
+   "d60": -1,
+   "d60pct": -8.3333
   },
-  "ts_followers": {
-   "value": 10135,
+  "spotify_ed_playlist_count": {
+   "value": 6,
    "d7": 0,
    "d7pct": 0,
    "d30": 0,
    "d30pct": 0,
-   "d60": -33,
-   "d60pct": -0.3206
+   "d60": -1,
+   "d60pct": -14.2857
+  },
+  "youtube_daily_video_views": {
+   "value": 3127,
+   "d7": 0,
+   "d7pct": 0,
+   "d30": 0,
+   "d30pct": 0,
+   "d60": -197148,
+   "d60pct": -79.5699
   }
  },
  "history": [
@@ -429,58 +447,66 @@
    "ins_followers": 75433,
    "tiktok_followers": 1588,
    "ycs_subscribers": 2930
+  },
+  {
+   "day": "2026-12-27",
+   "sp_monthly_listeners": 116338,
+   "sp_followers": 114185,
+   "ins_followers": 76191,
+   "tiktok_followers": 1606,
+   "ycs_subscribers": 2920
   }
  ],
  "extras": {
-  "updated": "2026-11-05",
+  "updated": "2026-12-27",
   "tracks": [
    {
     "name": "Weed Pin",
     "year": 2017,
-    "weekly_streams": 23637,
-    "monthly_streams": 96846
-   },
-   {
-    "name": "Work-Shy",
-    "year": 2015,
-    "weekly_streams": 13137,
-    "monthly_streams": 41232
+    "weekly_streams": 20258,
+    "monthly_streams": 96249
    },
    {
     "name": "Myopic",
     "year": 2023,
-    "weekly_streams": 12438,
-    "monthly_streams": 46707
+    "weekly_streams": 9598,
+    "monthly_streams": 45197
+   },
+   {
+    "name": "Work-Shy",
+    "year": 2015,
+    "weekly_streams": 7527,
+    "monthly_streams": 30966
    },
    {
     "name": "Bliss Out",
     "year": 2020,
-    "weekly_streams": 8566,
-    "monthly_streams": 31952
+    "weekly_streams": 6768,
+    "monthly_streams": 30617
    },
    {
-    "name": "Pynch",
-    "year": 2026,
-    "weekly_streams": 6854,
-    "monthly_streams": 25494
+    "name": "But Does It Work?",
+    "year": 2015,
+    "weekly_streams": 6169,
+    "monthly_streams": 24529
    },
    {
     "name": "Grubby",
     "year": 2018,
-    "weekly_streams": 6741,
-    "monthly_streams": 27873
-   },
-   {
-    "name": "Fun's Over",
-    "year": 2022,
-    "weekly_streams": 6132,
-    "monthly_streams": 20444
+    "weekly_streams": 5665,
+    "monthly_streams": 25896
    },
    {
     "name": "Unlicensed Hall Monitor",
     "year": 2018,
-    "weekly_streams": 5762,
-    "monthly_streams": 24573
+    "weekly_streams": 5452,
+    "monthly_streams": 23342
+   },
+   {
+    "name": "Fun's Over",
+    "year": 2022,
+    "weekly_streams": 5349,
+    "monthly_streams": 23826
    }
   ],
   "cities": [

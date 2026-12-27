@@ -77,5 +77,181 @@
    "title": "Early Onset"
   }
  },
- "shows": []
+ "shows": [
+  {
+   "day": "2027-04-02",
+   "city": "Memphis, TN",
+   "venue": "Satellite Music Hall"
+  },
+  {
+   "day": "2027-04-03",
+   "city": "Nashville, TN",
+   "venue": "Ryman Auditorium"
+  },
+  {
+   "day": "2027-04-06",
+   "city": "Atlanta, GA",
+   "venue": "The Tabernacle"
+  },
+  {
+   "day": "2027-04-08",
+   "city": "Orlando, FL",
+   "venue": "House of Blues"
+  },
+  {
+   "day": "2027-04-09",
+   "city": "Orlando, FL",
+   "venue": "House of Blues"
+  },
+  {
+   "day": "2027-04-11",
+   "city": "New Orleans, LA",
+   "venue": "Fillmore New Orleans"
+  },
+  {
+   "day": "2027-04-13",
+   "city": "Houston, TX",
+   "venue": "House of Blues"
+  },
+  {
+   "day": "2027-04-16",
+   "city": "Dallas, TX",
+   "venue": "South Side Ballroom"
+  },
+  {
+   "day": "2027-04-17",
+   "city": "Austin, TX",
+   "venue": "ACL Live at The Moody Theater"
+  },
+  {
+   "day": "2027-04-19",
+   "city": "Phoenix, AZ",
+   "venue": "The Van Buren"
+  },
+  {
+   "day": "2027-04-20",
+   "city": "Las Vegas, NV",
+   "venue": "Brooklyn Bowl"
+  },
+  {
+   "day": "2027-04-23",
+   "city": "San Diego, CA",
+   "venue": "Soma"
+  },
+  {
+   "day": "2027-04-24",
+   "city": "Los Angeles, CA",
+   "venue": "Hollywood Palladium"
+  },
+  {
+   "day": "2027-04-26",
+   "city": "San Francisco, CA",
+   "venue": "The Regency Ballroom"
+  },
+  {
+   "day": "2027-04-27",
+   "city": "Sacramento, CA",
+   "venue": "Channel 24"
+  },
+  {
+   "day": "2027-05-01",
+   "city": "Vancouver, BC",
+   "venue": "Commodore Ballroom"
+  },
+  {
+   "day": "2027-05-03",
+   "city": "Salt Lake City, UT",
+   "venue": "Rockwell at The Complex"
+  },
+  {
+   "day": "2027-05-04",
+   "city": "Denver, CO",
+   "venue": "The Mission Ballroom"
+  },
+  {
+   "day": "2027-05-06",
+   "city": "Kansas City, MO",
+   "venue": "Uptown Theater"
+  },
+  {
+   "day": "2027-05-07",
+   "city": "Minneapolis, MN",
+   "venue": "The Fillmore Minneapolis"
+  },
+  {
+   "day": "2027-05-08",
+   "city": "Omaha, NE",
+   "venue": "Steelhouse Omaha"
+  },
+  {
+   "day": "2027-05-11",
+   "city": "St. Louis, MO",
+   "venue": "The Pageant"
+  },
+  {
+   "day": "2027-05-13",
+   "city": "Indianapolis, IN",
+   "venue": "Egyptian Room at Old National Centre"
+  },
+  {
+   "day": "2027-05-14",
+   "city": "Chicago, IL",
+   "venue": "The Salt Shed"
+  },
+  {
+   "day": "2027-05-15",
+   "city": "Detroit, MI",
+   "venue": "The Fillmore Detroit"
+  },
+  {
+   "day": "2027-05-17",
+   "city": "Cleveland, OH",
+   "venue": "The Agora"
+  },
+  {
+   "day": "2027-05-18",
+   "city": "Columbus, OH",
+   "venue": "KEMBA Live!"
+  },
+  {
+   "day": "2027-05-20",
+   "city": "Cincinnati, OH",
+   "venue": "The Andrew J Brady Music Center"
+  },
+  {
+   "day": "2027-05-21",
+   "city": "Toronto, ON",
+   "venue": "History"
+  },
+  {
+   "day": "2027-05-22",
+   "city": "Pittsburgh, PA",
+   "venue": "Stage AE"
+  },
+  {
+   "day": "2027-05-24",
+   "city": "Philadelphia, PA",
+   "venue": "The Fillmore Philadelphia"
+  },
+  {
+   "day": "2027-05-25",
+   "city": "New York, NY",
+   "venue": "The Rooftop at Pier 17"
+  },
+  {
+   "day": "2027-05-28",
+   "city": "Boston, MA",
+   "venue": "MGM Music Hall at Fenway Park"
+  },
+  {
+   "day": "2027-05-29",
+   "city": "Asbury Park, NJ",
+   "venue": "The Stone Pony Summer Stage"
+  },
+  {
+   "day": "2027-05-30",
+   "city": "Baltimore, MD",
+   "venue": "Pier Six Pavilion"
+  }
+ ]
 }
