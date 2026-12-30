@@ -1,34 +1,34 @@
 {
- "generated": "2026-12-27T21:04:00.020Z",
+ "generated": "2026-12-30T15:24:56.072Z",
  "artist": {
   "id": "10907298",
   "name": "Save Us"
  },
  "metrics": {
   "airplay_streams": {
-   "value": 272,
-   "d7": 11,
-   "d7pct": 4.2146,
-   "d30": 30,
-   "d30pct": 12.3967,
+   "value": 279,
+   "d7": 15,
+   "d7pct": 5.6818,
+   "d30": 35,
+   "d30pct": 14.3443,
    "d60": 51,
    "d60pct": 23.7209
   },
   "deezer_ed_playlist_total_reach": {
-   "value": 14145,
-   "d7": 12,
-   "d7pct": 0.0849,
-   "d30": 60,
-   "d30pct": 0.426,
+   "value": 14147,
+   "d7": 10,
+   "d7pct": 0.0707,
+   "d30": 50,
+   "d30pct": 0.3547,
    "d60": -114077,
    "d60pct": -88.9718
   },
   "deezer_playlist_total_reach": {
-   "value": 14145,
-   "d7": 12,
-   "d7pct": 0.0849,
-   "d30": 60,
-   "d30pct": 0.426,
+   "value": 14147,
+   "d7": 10,
+   "d7pct": 0.0707,
+   "d30": 50,
+   "d30pct": 0.3547,
    "d60": -114077,
    "d60pct": -88.9718
   },
@@ -60,101 +60,119 @@
    "d60pct": -19.2469
   },
   "ins_followers": {
-   "value": 16712,
-   "d7": 50,
-   "d7pct": 0.3001,
-   "d30": 457,
-   "d30pct": 2.8114,
+   "value": 16755,
+   "d7": 79,
+   "d7pct": 0.4737,
+   "d30": 361,
+   "d30pct": 2.202,
    "d60": 2482,
    "d60pct": 17.469
   },
   "pandora_lifetime_streams": {
-   "value": 11358,
-   "d7": 48,
-   "d7pct": 0.4244,
-   "d30": 789,
-   "d30pct": 7.4652,
+   "value": 11390,
+   "d7": 51,
+   "d7pct": 0.4498,
+   "d30": 821,
+   "d30pct": 7.768,
    "d60": 1132,
    "d60pct": 11.0904
   },
   "shazam_count": {
    "value": 14781,
-   "d7": 7,
-   "d7pct": 0.0474,
-   "d30": 46,
-   "d30pct": 0.3122,
+   "d7": 3,
+   "d7pct": 0.0203,
+   "d30": 41,
+   "d30pct": 0.2782,
    "d60": 115,
    "d60pct": 0.7841
   },
+  "soundcloud_followers": {
+   "value": 89,
+   "d7": 1,
+   "d7pct": 1.1364,
+   "d30": 3,
+   "d30pct": 3.4884,
+   "d60": 19,
+   "d60pct": 27.5362
+  },
+  "soundcloud_plays": {
+   "value": 7222,
+   "d7": 463,
+   "d7pct": 6.8501,
+   "d30": 1034,
+   "d30pct": 16.7098,
+   "d60": 2147,
+   "d60pct": 46.5525
+  },
   "sp_followers": {
-   "value": 48440,
-   "d7": 297,
-   "d7pct": 0.6169,
-   "d30": 1728,
-   "d30pct": 3.6993,
+   "value": 48604,
+   "d7": 375,
+   "d7pct": 0.7775,
+   "d30": 1712,
+   "d30pct": 3.6509,
    "d60": 6208,
    "d60pct": 14.7182
   },
   "sp_monthly_listeners": {
-   "value": 398247,
-   "d7": 16633,
-   "d7pct": 4.3586,
-   "d30": -161180,
-   "d30pct": -28.8116,
+   "value": 397744,
+   "d7": 9216,
+   "d7pct": 2.372,
+   "d30": -114380,
+   "d30pct": -22.3344,
    "d60": -76842,
    "d60pct": -16.2011
   },
   "spotify_playlist_count": {
-   "value": 5335,
-   "d7": 76,
-   "d7pct": 1.4451,
-   "d30": 310,
-   "d30pct": 6.1692,
+   "value": 5380,
+   "d7": 92,
+   "d7pct": 1.7398,
+   "d30": 331,
+   "d30pct": 6.5558,
    "d60": 753,
    "d60pct": 16.477
   },
   "spotify_playlist_total_reach": {
-   "value": 2645261,
-   "d7": 5906,
-   "d7pct": 0.2238,
-   "d30": 78810,
-   "d30pct": 3.0708,
+   "value": 2653008,
+   "d7": 11763,
+   "d7pct": 0.4454,
+   "d30": 86031,
+   "d30pct": 3.3515,
    "d60": -446167,
    "d60pct": -14.4351
   },
   "tiktok_track_posts": {
-   "value": 667,
-   "d7": 13,
-   "d7pct": 1.9878,
-   "d30": 38,
-   "d30pct": 6.0413,
+   "value": 671,
+   "d7": 14,
+   "d7pct": 2.1309,
+   "d30": 40,
+   "d30pct": 6.3391,
    "d60": 141,
    "d60pct": 27.1676
   },
   "ycs_subscribers": {
-   "value": 4050,
-   "d7": 20,
-   "d7pct": 0.4963,
-   "d30": 90,
-   "d30pct": 2.2727,
+   "value": 4070,
+   "d7": 30,
+   "d7pct": 0.7426,
+   "d30": 100,
+   "d30pct": 2.5189,
    "d60": 350,
    "d60pct": 9.4595
   },
   "ycs_views": {
-   "value": 2190577,
-   "d7": 34153,
-   "d7pct": 1.5838,
-   "d30": 143620,
-   "d30pct": 7.0163,
+   "value": 2203224,
+   "d7": 32044,
+   "d7pct": 1.4759,
+   "d30": 142955,
+   "d30pct": 6.9387,
    "d60": 354467,
    "d60pct": 19.3392
   },
   "pandora_listeners_28_day": {
-   "value": 88,
-   "d7": -4,
-   "d7pct": -4.3478,
+   "value": 86,
+   "d7": -6,
+   "d7pct": -6.5217,
    "d30": -10,
-   "d30pct": -10.2041,
+   "d30pct": -10.4167,
    "d60": 28,
    "d60pct": 46.6667
   },
@@ -168,31 +186,13 @@
    "d60pct": 0
   },
   "spotify_ed_playlist_total_reach": {
-   "value": 1476985,
-   "d7": -328,
-   "d7pct": -0.0222,
-   "d30": 47397,
-   "d30pct": 3.3154,
+   "value": 1476834,
+   "d7": -442,
+   "d7pct": -0.0299,
+   "d30": 47402,
+   "d30pct": 3.3161,
    "d60": -812011,
    "d60pct": -35.4734
-  },
-  "soundcloud_followers": {
-   "value": 88,
-   "d7": 0,
-   "d7pct": 0,
-   "d30": 2,
-   "d30pct": 2.3256,
-   "d60": 19,
-   "d60pct": 27.5362
-  },
-  "soundcloud_plays": {
-   "value": 6759,
-   "d7": 0,
-   "d7pct": 0,
-   "d30": 774,
-   "d30pct": 12.9323,
-   "d60": 2147,
-   "d60pct": 46.5525
   },
   "spotify_ed_playlist_count": {
    "value": 3,
@@ -265,15 +265,6 @@
    "d30pct": -77.7778,
    "d60": -7,
    "d60pct": -77.7778
-  },
-  "pandora_stations_added": {
-   "value": 1,
-   "d7": 0,
-   "d7pct": 0,
-   "d30": -1,
-   "d30pct": -50,
-   "d60": 0,
-   "d60pct": 0
   },
   "deezer_ed_playlist_count": {
    "value": 1,
@@ -464,58 +455,66 @@
    "ins_followers": 16712,
    "tiktok_followers": null,
    "ycs_subscribers": 4050
+  },
+  {
+   "day": "2026-12-30",
+   "sp_monthly_listeners": 397744,
+   "sp_followers": 48604,
+   "ins_followers": 16755,
+   "tiktok_followers": null,
+   "ycs_subscribers": 4070
   }
  ],
  "extras": {
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "tracks": [
    {
     "name": "Distance",
     "year": 2023,
-    "weekly_streams": 63607,
-    "monthly_streams": 250966
+    "weekly_streams": 58308,
+    "monthly_streams": 256828
    },
    {
     "name": "Chains",
     "year": 2026,
-    "weekly_streams": 57608,
-    "monthly_streams": 250141
+    "weekly_streams": 53703,
+    "monthly_streams": 251270
    },
    {
     "name": "Last Of Me",
     "year": 2026,
-    "weekly_streams": 48444,
-    "monthly_streams": 192951
+    "weekly_streams": 48711,
+    "monthly_streams": 198522
    },
    {
     "name": "Drift",
     "year": 2023,
-    "weekly_streams": 29333,
-    "monthly_streams": 107228
+    "weekly_streams": 27960,
+    "monthly_streams": 109776
    },
    {
     "name": "Far",
     "year": 2026,
-    "weekly_streams": 23345,
-    "monthly_streams": 128157
+    "weekly_streams": 23209,
+    "monthly_streams": 123080
    },
    {
     "name": "Bruised",
     "year": 2025,
-    "weekly_streams": 22844,
-    "monthly_streams": 116169
+    "weekly_streams": 22423,
+    "monthly_streams": 112699
    },
    {
     "name": "Nightmare",
     "year": 2023,
-    "weekly_streams": 20281,
-    "monthly_streams": 91605
+    "weekly_streams": 22079,
+    "monthly_streams": 91236
    },
    {
     "name": "New Light",
     "year": 2023,
-    "weekly_streams": 18765,
-    "monthly_streams": 83887
+    "weekly_streams": 17473,
+    "monthly_streams": 82182
    }
   ],
   "cities": [

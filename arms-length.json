@@ -1,25 +1,16 @@
 {
- "generated": "2026-12-27T20:59:12.423Z",
+ "generated": "2026-12-30T15:24:56.522Z",
  "artist": {
   "id": "1710599",
   "name": "Arm's Length"
  },
  "metrics": {
-  "airplay_streams": {
-   "value": 193,
-   "d7": 2,
-   "d7pct": 1.0471,
-   "d30": 10,
-   "d30pct": 5.4645,
-   "d60": 13,
-   "d60pct": 7.2222
-  },
   "deezer_fans": {
-   "value": 1392,
+   "value": 1396,
    "d7": 10,
-   "d7pct": 0.7236,
-   "d30": 53,
-   "d30pct": 3.9582,
+   "d7pct": 0.7215,
+   "d30": 52,
+   "d30pct": 3.869,
    "d60": 93,
    "d60pct": 7.1704
   },
@@ -42,108 +33,108 @@
    "d60pct": 2.3962
   },
   "ins_followers": {
-   "value": 56760,
-   "d7": 169,
-   "d7pct": 0.2986,
-   "d30": 840,
-   "d30pct": 1.5021,
+   "value": 56818,
+   "d7": 146,
+   "d7pct": 0.2576,
+   "d30": 830,
+   "d30pct": 1.4825,
    "d60": 1358,
    "d60pct": 2.4518
   },
   "pandora_lifetime_streams": {
-   "value": 207987,
-   "d7": 1124,
-   "d7pct": 0.5434,
-   "d30": 10899,
-   "d30pct": 5.53,
+   "value": 208496,
+   "d7": 708,
+   "d7pct": 0.3407,
+   "d30": 11408,
+   "d30pct": 5.7883,
    "d60": 15092,
    "d60pct": 7.832
   },
   "pandora_listeners_28_day": {
-   "value": 1081,
-   "d7": 3,
-   "d7pct": 0.2783,
-   "d30": -31,
-   "d30pct": -2.7878,
+   "value": 1092,
+   "d7": 14,
+   "d7pct": 1.2987,
+   "d30": 8,
+   "d30pct": 0.738,
    "d60": 3,
    "d60pct": 0.2783
   },
   "pandora_stations_added": {
-   "value": 2,
-   "d7": 1,
-   "d7pct": 100,
-   "d30": 1,
-   "d30pct": 100,
+   "value": 3,
+   "d7": 2,
+   "d7pct": 200,
+   "d30": 2,
+   "d30pct": 200,
    "d60": 1,
    "d60pct": 100
   },
-  "shazam_count": {
-   "value": 17593,
-   "d7": 18,
-   "d7pct": 0.1024,
-   "d30": 115,
-   "d30pct": 0.658,
-   "d60": 347,
-   "d60pct": 2.0121
-  },
   "soundcloud_followers": {
-   "value": 464,
-   "d7": 3,
-   "d7pct": 0.6508,
-   "d30": 7,
-   "d30pct": 1.5317,
+   "value": 465,
+   "d7": 2,
+   "d7pct": 0.432,
+   "d30": 8,
+   "d30pct": 1.7505,
    "d60": 14,
    "d60pct": 3.1111
   },
   "sp_followers": {
-   "value": 79589,
-   "d7": 250,
-   "d7pct": 0.3151,
-   "d30": 1337,
-   "d30pct": 1.7086,
+   "value": 79707,
+   "d7": 266,
+   "d7pct": 0.3348,
+   "d30": 1373,
+   "d30pct": 1.7528,
    "d60": 2371,
    "d60pct": 3.0719
   },
   "spotify_playlist_count": {
-   "value": 14273,
-   "d7": 27,
-   "d7pct": 0.1895,
-   "d30": 113,
-   "d30pct": 0.798,
+   "value": 14302,
+   "d7": 36,
+   "d7pct": 0.2523,
+   "d30": 139,
+   "d30pct": 0.9814,
    "d60": 390,
    "d60pct": 2.8092
   },
+  "spotify_playlist_total_reach": {
+   "value": 1796773,
+   "d7": 9,
+   "d7pct": 0.0005,
+   "d30": 124611,
+   "d30pct": 7.4521,
+   "d60": 36262,
+   "d60pct": 2.0607
+  },
   "tiktok_followers": {
-   "value": 12329,
-   "d7": 14,
-   "d7pct": 0.1137,
-   "d30": 81,
-   "d30pct": 0.6613,
+   "value": 12340,
+   "d7": 17,
+   "d7pct": 0.138,
+   "d30": 87,
+   "d30pct": 0.71,
    "d60": 138,
    "d60pct": 1.1322
   },
   "tiktok_likes": {
-   "value": 85123,
-   "d7": 22,
-   "d7pct": 0.0259,
-   "d30": 80,
-   "d30pct": 0.0941,
+   "value": 85130,
+   "d7": 12,
+   "d7pct": 0.0141,
+   "d30": 76,
+   "d30pct": 0.0894,
    "d60": 243,
    "d60pct": 0.2863
   },
   "tiktok_top_video_views": {
-   "value": 2986915,
-   "d7": 3,
-   "d7pct": 0.0001,
-   "d30": 8756,
-   "d30pct": 0.294,
+   "value": 2986921,
+   "d7": 9,
+   "d7pct": 0.0003,
+   "d30": 8565,
+   "d30pct": 0.2876,
    "d60": 23746,
    "d60pct": 0.8014
   },
   "tiktok_track_posts": {
    "value": 2017,
-   "d7": 9,
-   "d7pct": 0.4482,
+   "d7": 5,
+   "d7pct": 0.2485,
    "d30": 49,
    "d30pct": 2.4898,
    "d60": 86,
@@ -159,40 +150,49 @@
    "d60pct": -40.1492
   },
   "sp_monthly_listeners": {
-   "value": 236532,
-   "d7": -270,
-   "d7pct": -0.114,
-   "d30": 3278,
-   "d30pct": 1.4053,
+   "value": 231762,
+   "d7": -5916,
+   "d7pct": -2.4891,
+   "d30": -5202,
+   "d30pct": -2.1953,
    "d60": 12438,
    "d60pct": 5.531
   },
   "spotify_ed_playlist_total_reach": {
-   "value": 625065,
-   "d7": -49,
-   "d7pct": -0.0078,
-   "d30": -386,
-   "d30pct": -0.0617,
+   "value": 625062,
+   "d7": -65,
+   "d7pct": -0.0104,
+   "d30": -387,
+   "d30pct": -0.0619,
    "d60": -87298,
    "d60pct": -12.2544
   },
-  "spotify_playlist_total_reach": {
-   "value": 1796037,
-   "d7": -195,
-   "d7pct": -0.0109,
-   "d30": 124117,
-   "d30pct": 7.4236,
-   "d60": 36262,
-   "d60pct": 2.0607
-  },
   "ws_views": {
-   "value": 38,
-   "d7": -252,
-   "d7pct": -50.501,
-   "d30": 100,
-   "d30pct": 6.8918,
+   "value": 59,
+   "d7": -191,
+   "d7pct": -43.2127,
+   "d30": 163,
+   "d30pct": 11.5032,
    "d60": -1132,
    "d60pct": -25.9573
+  },
+  "airplay_streams": {
+   "value": 193,
+   "d7": 0,
+   "d7pct": 0,
+   "d30": 9,
+   "d30pct": 4.8913,
+   "d60": 13,
+   "d60pct": 7.2222
+  },
+  "shazam_count": {
+   "value": 17684,
+   "d7": 0,
+   "d7pct": 0,
+   "d30": 101,
+   "d30pct": 0.5744,
+   "d60": 347,
+   "d60pct": 2.0121
   },
   "tiktok_top_video_comments": {
    "value": 9625,
@@ -401,58 +401,66 @@
    "ins_followers": 56760,
    "tiktok_followers": 12329,
    "ycs_subscribers": null
+  },
+  {
+   "day": "2026-12-30",
+   "sp_monthly_listeners": 231762,
+   "sp_followers": 79707,
+   "ins_followers": 56818,
+   "tiktok_followers": 12340,
+   "ycs_subscribers": null
   }
  ],
  "extras": {
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "tracks": [
    {
     "name": "Object Permanence",
     "year": 2022,
-    "weekly_streams": 65892,
-    "monthly_streams": 308337
+    "weekly_streams": 64058,
+    "monthly_streams": 305011
    },
    {
     "name": "Tough Love",
     "year": 2022,
-    "weekly_streams": 40098,
-    "monthly_streams": 171107
+    "weekly_streams": 33653,
+    "monthly_streams": 168466
    },
    {
     "name": "In Loving Memory",
     "year": 2022,
-    "weekly_streams": 34427,
-    "monthly_streams": 148787
+    "weekly_streams": 31401,
+    "monthly_streams": 148122
    },
    {
     "name": "You Ominously End",
     "year": 2025,
-    "weekly_streams": 15022,
-    "monthly_streams": 66059
+    "weekly_streams": 15155,
+    "monthly_streams": 66396
    },
    {
     "name": "Garamond",
     "year": 2021,
-    "weekly_streams": 14346,
-    "monthly_streams": 65118
+    "weekly_streams": 14221,
+    "monthly_streams": 66111
    },
    {
     "name": "Fatal Flaw",
     "year": 2025,
-    "weekly_streams": 12814,
-    "monthly_streams": 57462
+    "weekly_streams": 11896,
+    "monthly_streams": 57499
    },
    {
     "name": "Watercolour",
     "year": 2019,
-    "weekly_streams": 11657,
-    "monthly_streams": 61382
+    "weekly_streams": 11773,
+    "monthly_streams": 59980
    },
    {
-    "name": "Funny Face",
+    "name": "Palinopsia",
     "year": 2025,
-    "weekly_streams": 11036,
-    "monthly_streams": 46913
+    "weekly_streams": 10574,
+    "monthly_streams": 57717
    }
   ],
   "cities": [

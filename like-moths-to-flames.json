@@ -1,16 +1,25 @@
 {
- "generated": "2026-12-27T20:59:12.149Z",
+ "generated": "2026-12-30T15:24:56.177Z",
  "artist": {
   "id": "484706",
   "name": "Like Moths To Flames"
  },
  "metrics": {
+  "airplay_streams": {
+   "value": 287,
+   "d7": 1,
+   "d7pct": 0.3497,
+   "d30": 3,
+   "d30pct": 1.0563,
+   "d60": 5,
+   "d60pct": 1.7794
+  },
   "deezer_fans": {
-   "value": 24370,
-   "d7": 30,
-   "d7pct": 0.1233,
-   "d30": 161,
-   "d30pct": 0.665,
+   "value": 24386,
+   "d7": 34,
+   "d7pct": 0.1396,
+   "d30": 166,
+   "d30pct": 0.6854,
    "d60": 277,
    "d60pct": 1.15
   },
@@ -24,99 +33,108 @@
    "d60pct": -61.9163
   },
   "ins_followers": {
-   "value": 101115,
-   "d7": 171,
-   "d7pct": 0.1694,
-   "d30": 2626,
-   "d30pct": 2.6663,
+   "value": 101200,
+   "d7": 128,
+   "d7pct": 0.1266,
+   "d30": 2360,
+   "d30pct": 2.3877,
    "d60": 5625,
    "d60pct": 5.8917
   },
   "pandora_lifetime_streams": {
-   "value": 23792999,
-   "d7": 7289,
-   "d7pct": 0.0306,
-   "d30": 72854,
-   "d30pct": 0.3071,
+   "value": 23795952,
+   "d7": 4217,
+   "d7pct": 0.0177,
+   "d30": 75807,
+   "d30pct": 0.3196,
    "d60": 104274,
    "d60pct": 0.4402
   },
+  "pandora_stations_added": {
+   "value": 4,
+   "d7": 1,
+   "d7pct": 33.3333,
+   "d30": -2,
+   "d30pct": -33.3333,
+   "d60": -2,
+   "d60pct": -33.3333
+  },
   "shazam_count": {
-   "value": 90662,
-   "d7": 8,
-   "d7pct": 0.0088,
-   "d30": 110,
-   "d30pct": 0.1215,
+   "value": 90719,
+   "d7": 3,
+   "d7pct": 0.0033,
+   "d30": 146,
+   "d30pct": 0.1612,
    "d60": 419,
    "d60pct": 0.4643
   },
   "soundcloud_followers": {
-   "value": 2731,
-   "d7": 4,
-   "d7pct": 0.1467,
-   "d30": 33,
-   "d30pct": 1.2231,
+   "value": 2732,
+   "d7": 5,
+   "d7pct": 0.1834,
+   "d30": 26,
+   "d30pct": 0.9608,
    "d60": 71,
    "d60pct": 2.6722
   },
   "soundcloud_plays": {
-   "value": 286138,
-   "d7": 1886,
-   "d7pct": 0.6635,
-   "d30": 12097,
-   "d30pct": 4.4143,
+   "value": 287040,
+   "d7": 2423,
+   "d7pct": 0.8513,
+   "d30": 10157,
+   "d30pct": 3.6683,
    "d60": 26492,
    "d60pct": 10.2074
   },
   "sp_followers": {
-   "value": 324373,
-   "d7": 542,
-   "d7pct": 0.1674,
-   "d30": 3019,
+   "value": 324560,
+   "d7": 587,
+   "d7pct": 0.1812,
+   "d30": 3021,
    "d30pct": 0.9395,
    "d60": 6047,
    "d60pct": 1.9004
   },
   "sp_monthly_listeners": {
-   "value": 490826,
-   "d7": 14449,
-   "d7pct": 3.0331,
-   "d30": -7857,
-   "d30pct": -1.5755,
+   "value": 489973,
+   "d7": 6806,
+   "d7pct": 1.4086,
+   "d30": -4811,
+   "d30pct": -0.9723,
    "d60": -90489,
    "d60pct": -15.4868
   },
   "spotify_ed_playlist_total_reach": {
-   "value": 4697536,
-   "d7": 459,
-   "d7pct": 0.0098,
-   "d30": 1027125,
-   "d30pct": 27.9839,
+   "value": 4697498,
+   "d7": 30,
+   "d7pct": 0.0006,
+   "d30": 225454,
+   "d30pct": 5.0414,
    "d60": 1029546,
    "d60pct": 28.0686
   },
   "spotify_playlist_count": {
-   "value": 36923,
-   "d7": 79,
-   "d7pct": 0.2144,
-   "d30": 237,
-   "d30pct": 0.646,
+   "value": 36977,
+   "d7": 75,
+   "d7pct": 0.2032,
+   "d30": 289,
+   "d30pct": 0.7877,
    "d60": 749,
    "d60pct": 2.0706
   },
   "spotify_playlist_total_reach": {
-   "value": 8859062,
-   "d7": 19843,
-   "d7pct": 0.2245,
-   "d30": 973075,
-   "d30pct": 12.3393,
+   "value": 8865251,
+   "d7": 25864,
+   "d7pct": 0.2926,
+   "d30": 177131,
+   "d30pct": 2.0388,
    "d60": 821453,
    "d60pct": 10.2208
   },
   "tiktok_top_video_comments": {
    "value": 13020,
-   "d7": 68,
-   "d7pct": 0.525,
+   "d7": 22,
+   "d7pct": 0.1693,
    "d30": 91,
    "d30pct": 0.7038,
    "d60": 233,
@@ -124,37 +142,55 @@
   },
   "tiktok_top_video_views": {
    "value": 6743097,
-   "d7": 13127,
-   "d7pct": 0.1951,
-   "d30": 15491,
-   "d30pct": 0.2303,
+   "d7": 2327,
+   "d7pct": 0.0345,
+   "d30": 14391,
+   "d30pct": 0.2139,
    "d60": 75630,
    "d60pct": 1.1343
   },
   "tiktok_track_posts": {
-   "value": 8765,
-   "d7": 49,
-   "d7pct": 0.5622,
-   "d30": 138,
-   "d30pct": 1.5996,
+   "value": 8798,
+   "d7": 55,
+   "d7pct": 0.6291,
+   "d30": 165,
+   "d30pct": 1.9113,
    "d60": 378,
    "d60pct": 4.5075
   },
   "ycs_views": {
-   "value": 13858710,
-   "d7": 113698,
-   "d7pct": 0.8272,
-   "d30": 469536,
-   "d30pct": 3.5068,
+   "value": 13894860,
+   "d7": 105220,
+   "d7pct": 0.763,
+   "d30": 455231,
+   "d30pct": 3.3872,
    "d60": 1019420,
    "d60pct": 7.9454
+  },
+  "youtube_playlist_count": {
+   "value": 29,
+   "d7": 1,
+   "d7pct": 3.5714,
+   "d30": 7,
+   "d30pct": 31.8182,
+   "d60": 9,
+   "d60pct": 47.3684
+  },
+  "youtube_playlist_total_reach": {
+   "value": 36550938,
+   "d7": 15635,
+   "d7pct": 0.0428,
+   "d30": 10264871,
+   "d30pct": 39.0506,
+   "d60": 14164329,
+   "d60pct": 63.3157
   },
   "deezer_playlist_total_reach": {
    "value": 4953,
    "d7": -1,
    "d7pct": -0.0202,
-   "d30": -51939,
-   "d30pct": -91.294,
+   "d30": -51951,
+   "d30pct": -91.2959,
    "d60": -160545,
    "d60pct": -97.0072
   },
@@ -177,22 +213,13 @@
    "d60pct": 0.0825
   },
   "pandora_listeners_28_day": {
-   "value": 8554,
-   "d7": -253,
-   "d7pct": -2.8727,
-   "d30": -1758,
-   "d30pct": -17.0481,
+   "value": 8374,
+   "d7": -376,
+   "d7pct": -4.2971,
+   "d30": -1741,
+   "d30pct": -17.2121,
    "d60": -2664,
    "d60pct": -23.7116
-  },
-  "pandora_stations_added": {
-   "value": 1,
-   "d7": -3,
-   "d7pct": -75,
-   "d30": -2,
-   "d30pct": -66.6667,
-   "d60": -2,
-   "d60pct": -33.3333
   },
   "ts_followers": {
    "value": 96487,
@@ -204,22 +231,13 @@
    "d60pct": 0
   },
   "ws_views": {
-   "value": 112,
-   "d7": -569,
-   "d7pct": -47.1026,
-   "d30": 228,
-   "d30pct": 5.011,
+   "value": 91,
+   "d7": -552,
+   "d7pct": -56.9072,
+   "d30": 138,
+   "d30pct": 3.0907,
    "d60": -194,
    "d60pct": -1.8927
-  },
-  "airplay_streams": {
-   "value": 286,
-   "d7": 0,
-   "d7pct": 0,
-   "d30": 2,
-   "d30pct": 0.7042,
-   "d60": 5,
-   "d60pct": 1.7794
   },
   "amazon_ed_playlist_count": {
    "value": 8,
@@ -243,8 +261,8 @@
    "value": 11,
    "d7": 0,
    "d7pct": 0,
-   "d30": 3,
-   "d30pct": 37.5,
+   "d30": 1,
+   "d30pct": 10,
    "d60": 3,
    "d60pct": 37.5
   },
@@ -256,24 +274,6 @@
    "d30pct": 50,
    "d60": 1,
    "d60pct": 50
-  },
-  "youtube_playlist_count": {
-   "value": 28,
-   "d7": 0,
-   "d7pct": 0,
-   "d30": 9,
-   "d30pct": 47.3684,
-   "d60": 9,
-   "d60pct": 47.3684
-  },
-  "youtube_playlist_total_reach": {
-   "value": 36535303,
-   "d7": 0,
-   "d7pct": 0,
-   "d30": 14116609,
-   "d30pct": 62.968,
-   "d60": 14164329,
-   "d60pct": 63.3157
   },
   "deezer_ed_playlist_count": {
    "value": 0,
@@ -288,7 +288,7 @@
    "value": 0,
    "d7": 0,
    "d7pct": 0,
-   "d30": -51937,
+   "d30": -51949,
    "d30pct": -100,
    "d60": -160541,
    "d60pct": -100
@@ -302,23 +302,23 @@
    "d60": -3,
    "d60pct": -37.5
   },
-  "itunes_ed_playlist_count": {
-   "value": 7,
-   "d7": 0,
-   "d7pct": 0,
-   "d30": -1,
-   "d30pct": -12.5,
-   "d60": -2,
-   "d60pct": -22.2222
-  },
   "youtube_daily_video_views": {
    "value": 27609,
    "d7": 0,
    "d7pct": 0,
-   "d30": -132365,
-   "d30pct": -23.7087,
+   "d30": -198727,
+   "d30pct": -35.8019,
    "d60": -563418,
    "d60pct": -33.4652
+  },
+  "itunes_ed_playlist_count": {
+   "value": 7,
+   "d7": 0,
+   "d7pct": 0,
+   "d30": 0,
+   "d30pct": 0,
+   "d60": -2,
+   "d60pct": -22.2222
   },
   "sp_popularity": {
    "value": 55,
@@ -491,58 +491,66 @@
    "ins_followers": 101115,
    "tiktok_followers": null,
    "ycs_subscribers": 8620
+  },
+  {
+   "day": "2026-12-30",
+   "sp_monthly_listeners": 489973,
+   "sp_followers": 324560,
+   "ins_followers": 101200,
+   "tiktok_followers": null,
+   "ycs_subscribers": 8620
   }
  ],
  "extras": {
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "tracks": [
-   {
-    "name": "Salting the Earth",
-    "year": 2025,
-    "weekly_streams": 71166,
-    "monthly_streams": 312060
-   },
    {
     "name": "I Don’t Want to Be Here Anymore",
     "year": 2026,
-    "weekly_streams": 66352,
-    "monthly_streams": 317992
+    "weekly_streams": 66981,
+    "monthly_streams": 319048
+   },
+   {
+    "name": "Salting the Earth",
+    "year": 2025,
+    "weekly_streams": 65716,
+    "monthly_streams": 311458
    },
    {
     "name": "Where the Quiet Devours Me Whole",
     "year": 2026,
-    "weekly_streams": 46834,
-    "monthly_streams": 212397
+    "weekly_streams": 46713,
+    "monthly_streams": 214168
    },
    {
     "name": "Tie the Ivy Through My Ribcage",
     "year": 2026,
-    "weekly_streams": 45771,
-    "monthly_streams": 219718
-   },
-   {
-    "name": "Too Little Too Late",
-    "year": 2025,
-    "weekly_streams": 36563,
-    "monthly_streams": 128852
+    "weekly_streams": 42393,
+    "monthly_streams": 216733
    },
    {
     "name": "How to Be Lonely",
     "year": 2026,
-    "weekly_streams": 33489,
-    "monthly_streams": 154392
+    "weekly_streams": 31700,
+    "monthly_streams": 153357
    },
    {
     "name": "Even God Has A Hell",
     "year": 2017,
-    "weekly_streams": 30195,
-    "monthly_streams": 132501
+    "weekly_streams": 28110,
+    "monthly_streams": 134175
    },
    {
-    "name": "Over the Garden Wall",
-    "year": 2024,
-    "weekly_streams": 28359,
-    "monthly_streams": 110908
+    "name": "Too Little Too Late",
+    "year": 2025,
+    "weekly_streams": 26011,
+    "monthly_streams": 130181
+   },
+   {
+    "name": "Bury Your Pain",
+    "year": 2015,
+    "weekly_streams": 25048,
+    "monthly_streams": 111944
    }
   ],
   "cities": [
